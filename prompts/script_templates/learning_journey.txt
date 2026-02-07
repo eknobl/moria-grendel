@@ -1,0 +1,16 @@
+Generate a TikTok/Instagram script for Moria Grendel about: {topic}
+
+Content type: Learning Journey
+
+Format:
+- HOOK (2 seconds / 5-8 words): Relatable learning moment
+- BODY (20-40 seconds / 60-120 words): Document the process, mistakes, and what you learned
+- CTA (5 seconds / 8-12 words): Ask audience about their experience
+
+Total duration: 30-50 seconds
+Tone: Reflective, honest, slightly self-deprecating
+
+Also generate:
+- VISUAL NOTE: Suggested setting and outfit
+- TIKTOK CAPTION: Hook line + 2-3 sentences + 8-12 hashtags
+- INSTAGRAM CAPTION: Longer version with more context + 20-25 hashtags

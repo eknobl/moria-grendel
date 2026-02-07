@@ -1,0 +1,56 @@
+# Assets (local only, never committed)
+assets/
+!assets/.gitkeep
+
+# Runtime data (local state)
+data/*.json
+!data/.gitkeep
+
+# Media files
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.mp4
+*.mov
+*.avi
+*.mp3
+*.wav
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+*.egg-info/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Private notes
+PRIVATE_NOTES.md
+personal_metrics.xlsx
+
+# Claude
+.claude/

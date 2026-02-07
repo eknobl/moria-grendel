@@ -1,0 +1,16 @@
+Generate a TikTok/Instagram script for Moria Grendel about: {topic}
+
+Content type: Personal (books/food/fashion/culture)
+
+Format:
+- HOOK (2 seconds / 5-8 words): Relatable or intriguing personal moment
+- BODY (20-30 seconds / 50-90 words): Share genuine enthusiasm, personal story or recommendation
+- CTA (5 seconds / 8-12 words): Ask for recommendations or opinions
+
+Total duration: 25-40 seconds
+Tone: Warm, genuine, enthusiastic but grounded
+
+Also generate:
+- VISUAL NOTE: Suggested setting and outfit
+- TIKTOK CAPTION: Hook line + 2-3 sentences + 8-12 hashtags
+- INSTAGRAM CAPTION: Longer version with more context + 20-25 hashtags

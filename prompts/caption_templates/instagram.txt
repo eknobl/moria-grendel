@@ -1,0 +1,19 @@
+Convert this script into an Instagram Reels caption:
+
+{script}
+
+Requirements:
+- Strong hook in first line
+- 3-5 sentences with more context than TikTok version
+- Natural call-to-action
+- Line breaks for readability
+- 20-25 relevant hashtags (can be in a comment or at end)
+- 1-3 emoji max
+
+Hashtag strategy:
+- 5-7 AI/tech hashtags
+- 5-7 content-type specific
+- 5-7 niche/community
+- 3-4 broader discovery
+
+Tone: Slightly more polished than TikTok but still Moria's authentic voice

@@ -1,0 +1,17 @@
+Generate a TikTok/Instagram script for Moria Grendel about: {topic}
+
+Content type: Tool Review
+
+Format:
+- HOOK (2 seconds / 5-8 words): Stops the scroll
+- BODY (20-40 seconds / 60-120 words): Delivers value - honest testing, show results, mention cost/time
+- CTA (5 seconds / 8-12 words): Engages audience
+
+Total duration: 30-50 seconds
+Tone: Conversational, honest
+Special note: Show both successes and failures. Be transparent about limitations.
+
+Also generate:
+- VISUAL NOTE: Suggested setting and outfit
+- TIKTOK CAPTION: Hook line + 2-3 sentences + 8-12 hashtags
+- INSTAGRAM CAPTION: Longer version with more context + 20-25 hashtags

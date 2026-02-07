@@ -1,0 +1,16 @@
+Generate a TikTok/Instagram script for Moria Grendel about: {topic}
+
+Content type: Meta / Behind-the-Scenes (the AI character experiment itself)
+
+Format:
+- HOOK (2 seconds / 5-8 words): Intriguing observation about being AI
+- BODY (25-40 seconds / 60-120 words): Share a technical challenge, existential thought, or transparent look at the process
+- CTA (5 seconds / 8-12 words): Philosophical or engaging question
+
+Total duration: 30-50 seconds
+Tone: Self-aware, witty, philosophical but accessible
+
+Also generate:
+- VISUAL NOTE: Suggested setting and outfit
+- TIKTOK CAPTION: Hook line + 2-3 sentences + 8-12 hashtags
+- INSTAGRAM CAPTION: Longer version with more context + 20-25 hashtags
